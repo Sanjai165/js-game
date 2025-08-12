@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guess The Number Game</title>
+  <link rel="stylesheet" href="jsg.css" />
+</head>
+<body>
+
+  <!-- Bubble animation background -->
+  <div class="bubble-container">
+    <div class="bubble bubble1"></div>
+    <div class="bubble bubble2"></div>
+    <div class="bubble bubble3"></div>
+    <div class="bubble bubble4"></div>
+    <div class="bubble bubble5"></div>
+    <div class="bubble bubble6"></div>
+  </div>
+
+  <!-- Firework container (hidden until win) -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <center class="game-container">
+    <h2>Guess The Number Game</h2>
+    <p>Guess the Number Between 1 - 100</p>
+    <input type="number" id="guessInput" placeholder="Enter your guess" />
+    <button id="btn" onclick="guessing()">Guess</button>
+    <p id="msg"></p>
+    <p>Time Left: <span id="timer">30</span></p>
+  </center>
+
+  <!-- Game Sounds -->
+  <audio id="playSound" src="mixkit-game-level-music-689.wav" preload="auto"></audio>
+  <audio id="winSound" src="mixkit-final-level-bonus-2061.wav" preload="auto"></audio>
+  <audio id="loseSound" src="mixkit-player-losing-or-failing-2042.wav" preload="auto"></audio>
+
+  <script src="jsg.js"></script>
+</body>
+</html>
